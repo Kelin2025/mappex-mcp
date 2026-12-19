@@ -1,0 +1,26 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "ai.mappex/mappex-mcp",
+  "title": "Mappex \u2014 Game Design & Steam Research MCP Server",
+  "description": "Hosted MCP server for game developers using Claude, Codex, and Cursor: shipped Steam game breakdowns, player feedback, mechanic benchmarks, project docs, and PC publisher data.",
+  "version": "1.0.0",
+  "websiteUrl": "https://mappex.ai/features/mcp",
+  "repository": {
+    "url": "https://github.com/Kelin2025/mappex-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mappex.ai/api/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Mappex API key from https://mappex.ai/integrations/mcp (format: Bearer YOUR_API_KEY)",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}
